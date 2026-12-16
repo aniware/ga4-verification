@@ -1,0 +1,2 @@
+# ga4-verification
+Googleアナリティクスの動作検証をするための静的ページ
